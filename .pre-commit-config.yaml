@@ -1,0 +1,9 @@
+repos:
+- repo: https://github.com/vooterr/py_project.git
+  rev: v4.5.0 # Используйте актуальную версию
+  hooks:
+  - id: trailing-whitespace # Удаляет пробелы в конце строк
+  - id: end-of-file-fixer # Добавляет новую строку в конце файла
+  - id: check-yaml # Проверяет синтаксис YAML
+  - id: check-json # Проверяет синтаксис JSON
+  - id: mypy
